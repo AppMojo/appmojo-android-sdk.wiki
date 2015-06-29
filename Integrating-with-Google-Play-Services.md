@@ -1,4 +1,3 @@
-# Integrating with Google Play Services
 Please begin by setting up Google Play Services as described on the [**Android Developers page**](https://developers.google.com/android/guides/setup). Note that the ads functionality of Google Play Services requires Android 2.3 or higher.
 
 ### Verify changes to your application's manifest file
