@@ -11,4 +11,4 @@ Ensure that you updated your application's manifest file to include the followin
 
 
 ### Copy Wrapper Files
-Copy the `AMAdMobBannerAdapter` and `AMAdMobInterstitialAdapter` classes into the `net.appsynth.appmojo.sdk.ads.views` package of your application's src/ directory. You can find these classes in the AppMojo extras directory (extras/src/net/appsynth/appmojo/sdk/admob).
+Copy the `AMAdMobBannerAdapter` and `AMAdMobInterstitialAdapter` classes into the `net.appsynth.appmojo.sdk.ads.views` package of your application's src/ directory. You can find these classes in the AppMojo extras directory (extras/src/net/appsynth/appmojo/admob).
