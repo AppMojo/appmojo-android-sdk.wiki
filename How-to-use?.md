@@ -1,5 +1,3 @@
-# How to use?
-
 ### 1. Include library
 **Manual:**
 * Download [appmojo-sdk.jar](https://github.com/AppMojo/appmojo-android-sdk)
