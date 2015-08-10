@@ -24,5 +24,5 @@ Copy the `AMAdMobBannerAdapter` and `AMAdMobInterstitialAdapter` classes into th
 
 
 ### Usage
-To start using please following the [How to use?](https://github.com/AppMojo/appmojo-android-sdk/wiki/How-to-use%3F).
+To start using please following the [**How to use?**](https://github.com/AppMojo/appmojo-android-sdk/wiki/How-to-use%3F).
   
