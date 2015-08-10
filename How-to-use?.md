@@ -19,15 +19,15 @@ dependencies {
 ```
 
 ### 3 Add the third party adapter files to your project
-The `extras/src/com/appmojo` folder contains a set of adapter classes; simply copy the ones you want into com.appmojo.sdk package in your src/ directory. Currently, our SDK supports the following third-party ad types:
+The `extras/src/com/appmojo` folder contains a set of adapter classes; simply copy the ones you want into `com.appmojo.sdk` package in your src/ directory. Currently, our SDK supports the following third-party ad types:
 * Google AdMob (through Play Services)
     * Banner ads (`AMAdMobBannerAdapter.java`)
     * Interstitial ads (`AMAdMobInterstitialAdapter.java`)
 
-**Note**: Some ad network need to be set up the project before using it. Please follow the [Integrate with third party networks](https://github.com/AppMojo/appmojo-android-sdk/wiki/Integrate-with-third-party-networks) to make sure your project is ready to use. 
+**Note**: Some ad network need to be set up the project before using it. Please follow the [**Integrate with third party networks**](https://github.com/AppMojo/appmojo-android-sdk/wiki/Integrate-with-third-party-networks) to make sure your project is ready to use. 
 
 ### 4 Banner View
-Add following code to you xml. In the AMBannerView tag, set `AMAdSizedSize` to `BANNER` and `AMPlacementId` to `YOUR-AD-PLACEMENT-ID`. Note that for the adPlacementId, you will have it when you already set up the experiment in [AppMojo Dashboard](http://www.appmojo.com/).
+Add following code to you xml. In the AMBannerView tag, set `AMAdSizedSize` to `BANNER` and `AMPlacementId` to `YOUR-AD-PLACEMENT-ID`. Note that for the adPlacementId, you will have it when you already set up the experiment in [**AppMojo Dashboard**](http://www.appmojo.com/).
 
 ```Xml
 <RelativeLayout ...
@@ -64,7 +64,7 @@ protected void onCreate(Bundle savedInstanceState) {
 
 
 ### 6. Running
-The last change needed is for AppMojo to start the process by adding the following command in your **first activity**. Note that `YOUR-APP-ID` and `YOUR-APP-SECRET` you can find them in your account on [AppMojo Dashboard](http://www.appmojo.com/).
+The last change needed is for AppMojo to start the process by adding the following command in your **first activity**. Note that `YOUR-APP-ID` and `YOUR-APP-SECRET` you can find them in your account on [**AppMojo Dashboard**](http://www.appmojo.com/).
 ```Java
 public class FirstActivity extends Activity {
     @Override
