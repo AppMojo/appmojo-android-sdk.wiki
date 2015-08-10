@@ -1,6 +1,6 @@
 ### 1. Include library
 **Manual:**
-* Download [appmojo-sdk.jar](https://github.com/AppMojo/appmojo-android-sdk)
+* Download [appmojo-sdk.jar](https://github.com/AppMojo/appmojo-android-sdk/blob/develop/downloads/jars/appmojo-sdk.jar)
 * Put the JAR in the libs subfolder of your Android project
 
 **Gradle:**
