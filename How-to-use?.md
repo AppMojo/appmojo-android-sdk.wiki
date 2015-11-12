@@ -1,13 +1,13 @@
 ### 1. Include library
 **Manual:**
-* Download [appmojo-sdk.jar](https://github.com/AppMojo/appmojo-android-sdk/blob/develop/downloads/jars/appmojo-sdk-0.0.7.jar?raw=true)
+* Download [appmojo-sdk.jar](https://github.com/AppMojo/appmojo-android-sdk/blob/develop/downloads/jars/appmojo.jar?raw=true)
 * Put the JAR in the libs subfolder of your Android project
 
 **Gradle:**
 ```gradle
 dependencies {
     ...
-    compile 'com.appmojo:appmojo-sdk:0.0.7'
+    compile 'com.appmojo:appmojo-sdk:0.0.14'
 }
 ```
 
